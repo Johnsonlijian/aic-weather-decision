@@ -1,3 +1,5 @@
+> For version 2.0.0 follow the [current runbook](v2/REPRODUCIBLE_RUNBOOK.md). The instructions below cover the September 2026 version.
+
 # Reproducible runbook
 
 This runbook rebuilds the result-bearing outputs of the study from raw inputs or,

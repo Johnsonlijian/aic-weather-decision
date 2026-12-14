@@ -1,0 +1,3 @@
+provider,source,access_url,metadata_or_terms,derived_material,source_check_date
+KNMI,Hourly Dutch station observations FX in units of 0.1 m/s,https://www.daggegevens.knmi.nl/klimatologie/uurgegevens,https://dataplatform.knmi.nl/dataset/hourly-in-situ-meteorological-observations-validated-1-0,Observed forward-window maxima in m/s and strict threshold indicators; attribution under CC BY 4.0,2026-12-14
+NOAA NCEP,Historical Global Forecast System 0.25-degree surface gust forecasts,https://registry.opendata.aws/noaa-gfs-bdp-pds/,https://registry.opendata.aws/noaa-gfs-bdp-pds/,Station-grid samples and derived forecast maxima; NOAA open data via NODD; exact public message locators in archive/archive_messages.csv.gz,2026-12-14

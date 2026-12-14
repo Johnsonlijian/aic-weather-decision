@@ -1,0 +1,6 @@
+station,epoch_start_hours,shift,decision_utc_hours,issue_utc_hours,previous_forecast_ms,current_forecast_ms,station_max_ms,honor,revise,changes,honor_progress,revise_progress
+286,488700,8,488784,488772,14.71762753,14.32669544,14,failed,failed,0,0,0
+286,488700,9,488796,488784,14.30429268,15.12691689,17,failed,idle,1,0,0
+286,488700,10,488808,488796,11.61644745,11.60771465,11,worked,worked,0,1,1
+286,488700,11,488820,488808,6.606631756,6.812652111,10,worked,worked,0,2,2
+286,488700,12,488832,488820,6.10759449,6.530698299,8,worked,worked,0,3,3

@@ -1,0 +1,4 @@
+split,station_decisions,missing_manifest_forecast,mismatching_block_max,maximum_absolute_error_ms,two_six_hourly_valid_instants,min_run_age_hours,max_run_age_hours,nominal_latency_violations,index_timestamp_missing,index_modified_later_than_epoch,distinct_archive_runs
+CAL,31380,0,0,7.105427357601002e-15,31338,12,12,0,0,0,731
+TEST,18540,0,0,7.105427357601002e-15,18540,12,12,0,0,0,420
+LATER,28560,0,0,7.105427357601002e-15,28560,12,12,0,0,0,661

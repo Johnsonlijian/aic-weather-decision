@@ -1,0 +1,56 @@
+{
+  "last_zero_based_index": 11,
+  "elapsed": 12,
+  "recorded_busy": 10,
+  "recorded_idle": 50,
+  "finish_index": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    9,
+    11
+  ],
+  "loads_through_completion": [
+    1,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1
+  ],
+  "corrected_one_crane": [
+    2,
+    4,
+    7,
+    9,
+    11,
+    13,
+    15,
+    17,
+    18,
+    20
+  ],
+  "corrected_two_cranes": [
+    2,
+    4,
+    7,
+    9,
+    9,
+    11,
+    11,
+    13,
+    14,
+    16
+  ]
+}

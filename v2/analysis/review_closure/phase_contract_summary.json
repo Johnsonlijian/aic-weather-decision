@@ -1,0 +1,51 @@
+{
+  "checked_base_trajectories": 3925,
+  "cal_12_20_tuning": {
+    "current": {
+      "best_single": 12,
+      "best_pair_mean": 6.678829516539439,
+      "best_c_start": 12,
+      "best_c_cont": null
+    },
+    "wait": {
+      "best_single": 15,
+      "best_pair_mean": 6.667913486005088,
+      "best_c_start": 12,
+      "best_c_cont": 21
+    },
+    "honor": {
+      "best_single": 15,
+      "best_pair_mean": 6.577226463104325,
+      "best_c_start": 12,
+      "best_c_cont": null
+    },
+    "revise": {
+      "best_single": 21,
+      "best_pair_mean": 6.7624173027989825,
+      "best_c_start": 13,
+      "best_c_cont": null
+    }
+  },
+  "cal_makespan_tuning": {
+    "task_summed_0.30": {
+      "honor": 15,
+      "revise": 15
+    },
+    "makespan_0.30": {
+      "honor": 11,
+      "revise": 12
+    },
+    "makespan_1.00": {
+      "honor": 13,
+      "revise": 13
+    },
+    "makespan_2.40": {
+      "honor": 15,
+      "revise": 15
+    }
+  },
+  "phase_rows": 26,
+  "contract_rows": 14,
+  "loo_rows": 18,
+  "status": "PASS"
+}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the archived version used for your calculations."
+title: "Wind forecasts and crane bookings"
+type: software
+authors:
+  - family-names: "Ren"
+    given-names: "Lijian"
+    affiliation: "Inner Mongolia University of Technology"
+version: "2.0.0"
+doi: "10.5281/zenodo.25177642"
+repository-code: "https://github.com/Johnsonlijian/aic-weather-decision"
+url: "https://zenodo.org/records/25177642"
+license: MIT
+date-released: "2026-12-14"
+keywords:
+  - construction scheduling
+  - crane reservations
+  - wind forecasts
+  - simulation
+  - cost analysis

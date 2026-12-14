@@ -1,0 +1,7 @@
+{
+  "epochs_multi3.csv": "572a5b220119390ada5d35ba7008df73ac6bcb5f621825bca77d49811e2ac163",
+  "epochs_holdout.csv": "edaada8a07e04679e02d411906dc71f03d0641fd1d52a164abe1171e2a20f650",
+  "gfs_gust_manifest_multi.jsonl": "2b609ad4f41915b7bb25d46c541c67bc569e9989310312101d5fa2efd9587575",
+  "gfs_gust_manifest_multi00.jsonl": "c3766e512c13b5233ff319728106dbee1268010db360e105afd9390fb0304836",
+  "gfs_gust_manifest_newperiod.jsonl": "206c9c52fb2b740c91c48cfb614bcb596971db30358c851a10f3234743eb991e"
+}

@@ -1,0 +1,2 @@
+# Retain the distributed bytes on all checkouts for MANIFEST_SHA256.txt.
+* -text

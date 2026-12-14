@@ -1,0 +1,9 @@
+period,failures_after_revision,n,fewer_failed_attempts,extra_task_shifts_late,extra_lateness_packages,cheaper,costlier,weather_and_idle,late,fees,cost_change
+LATER,all,476,355,1195,79,108,70,-436.65,358.5,179.5,101.35
+LATER,fewer,136,381,776,49,108,28,-468.63,232.8,144,-91.83
+LATER,equal,327,0,199,18,0,29,0,59.7,24,83.7
+LATER,more,13,-26,220,12,0,13,31.98,66,11.5,109.48
+TEST,all,309,139,299,25,48,15,-170.97,89.7,39.5,-41.77
+TEST,fewer,54,141,170,16,48,6,-173.43,51,34.5,-87.93
+TEST,equal,253,0,125,7,0,7,0,37.5,4,41.5
+TEST,more,2,-2,4,2,0,2,2.46,1.2,1,4.66

@@ -1,0 +1,20 @@
+{
+  "model": "scalar event loop, with independent eligibility and capacity state",
+  "station_packages_scored": 785,
+  "controller_scenario_period_rows_checked": 28260,
+  "unique_action_replays": 10205,
+  "checked_fields": [
+    "cancellations",
+    "starts",
+    "busy_blocks",
+    "mismatch_blocks",
+    "tardiness",
+    "remaining_task_blocks",
+    "completed",
+    "makespan",
+    "idle_blocks",
+    "cost"
+  ],
+  "excluded": "lead-stratified model; independently reconstructed signals cover pooled/raw rules",
+  "disagreements": 0
+}

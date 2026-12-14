@@ -1,0 +1,4 @@
+period,total,complete_and_timely,incomplete,late_with_complete_data,stations,unique_starts,latest_index_margin_h
+CAL,523,393,130,0,45,60,6.722777778
+TEST,309,309,0,0,45,29,7.254722222
+LATER,476,476,0,0,44,37,6.074722222

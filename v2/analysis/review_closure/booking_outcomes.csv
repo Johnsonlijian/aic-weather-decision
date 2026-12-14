@@ -1,0 +1,3 @@
+period,packages,cheaper,equal,costlier,saved_L,extra_L,net_cost_L,charged_packages,charged_same_starts,charged_same_starts_finishes,changes_same_dates,avoided_same_dates,fees_same_dates_L,net_same_dates_L,inspection_later,inspection_more_tardy,inspection_added_tardiness
+TEST,309,48,246,15,93.46,51.69,-41.77,63,31,30,33,63,16.5,-60.99,23,12,26
+LATER,476,108,298,70,225.6,326.95,101.35,178,60,56,87,133,43.5,-120.09,84,56,174
